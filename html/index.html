@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная - Наследие Байкала</title>
+    <link rel="icon" type="image/jpeg" href="../media/logo/2.jpg">
+    <link rel="stylesheet" href="../css/main.css">
+    <script>
+        // Применяем тему сразу, до загрузки DOM
+        (function() {
+            try {
+                if (typeof(Storage) !== "undefined" && localStorage) {
+                    const savedTheme = localStorage.getItem('theme') || 'theme-light';
+                    document.documentElement.className = savedTheme;
+                } else {
+                    document.documentElement.className = 'theme-light';
+                }
+            } catch(e) {
+                document.documentElement.className = 'theme-light';
+            }
+        })();
+    </script>
+    <script defer src="../js/main.js"></script>
+    <script>
+        // Проверка загрузки файлов
+        window.addEventListener('load', function() {
+            console.log('Страница загружена');
+            const cssLoaded = document.styleSheets.length > 0;
+            console.log('CSS загружен:', cssLoaded);
+            console.log('Текущая тема:', document.documentElement.className);
+        });
+    </script>
+</head>
+
+<body>
+
+<header class="top-menu">
+    <div class="logo">⚓ Наследие Байкала</div>
+    <nav class="top-nav">
+        <div class="search-container">
+            <input type="text" id="searchInput" class="search-input" placeholder="Поиск по статьям...">
+            <div id="searchResults" class="search-results"></div>
+        </div>
+        <!-- Переключатель темы для мобильных -->
+        <div class="theme-switcher-mobile">
+            <span>Тема</span>
+            <label class="switch">
+                <input type="checkbox" class="theme-slider" id="theme-slider-mobile">
+                <span class="slider round"></span>
+            </label>
+        </div>
+    </nav>
+</header>
+
+<!-- Переключатель темы для десктопа -->
+<div class="theme-switcher-desktop">
+    <span>Тема</span>
+    <label class="switch">
+        <input type="checkbox" class="theme-slider" id="theme-slider-desktop">
+        <span class="slider round"></span>
+    </label>
+</div>
+
+<!-- Кнопка "Наверх" -->
+
+
+<main class="main-content">
+    <!-- Заголовочная секция с параллакс-эффектом -->
+    <section class="title-section parallax" style="background-image:url('../media/image/11.jpg');">
+        <div class="title-content fade-in">
+            <h1>Наследие Байкала</h1>
+            <p>Исследуйте историю Байкальской переправы и ледокола ангара</p>
+        </div>
+    </section>
+
+    <!-- Информация об авторе -->
+    <section class="author-section text-block fade-in">
+        <div class="author-content">
+            <div class="author-info">
+                <h2>Об авторе</h2>
+                <p><strong>ФИО:</strong> Мелентьев Станислав Михайлович</p>
+                <p><strong>Род деятельности:</strong> Ученик</p>
+                <p><strong>Интересы:</strong> История судоходства</p>
+                <p><strong>Цель проекта:</strong> Исследовать роль и значение Байкальской железнодорожной паромной переправы в обеспечении непрерывности транспортного сообщения по Транссибу</p>
+                
+
+
+                <h2>Контакты</h2>
+                <p><strong>Телефон:</strong> 8-924-709-94-70</p>
+                <p><strong>Email:</strong> stasmelentev2010@gmail.com</p>
+                
+                <h2>Благодарности</h2>
+                <ul>
+                    <li>Благодарность музею «Ангара»</li>
+                    <li>Благодарность научному руководителю </li>
+                    <li>Благодарность </li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Секция со статьями -->
+    <section class="articles-section fade-in">
+        <h2 class="articles-title">Статьи</h2>
+        <div class="articles-grid" id="articlesGrid">
+            <!-- Карточка статьи о ледоколе Ангара -->
+            <article class="article-card">
+                <a href="angara.html" class="article-link">
+                    <div class="article-image">
+                        <img src="../media/image/11.jpg" alt="Ледокол Ангара">
+                    </div>
+                    <div class="article-content">
+                        <h3>Ледокол «Ангара»</h3>
+                        <p class="article-description">
+                            История уникального ледокола, сохранившегося до наших дней. Узнайте о технических характеристиках, 
+                            драматической истории и втором рождении этого легендарного судна.
+                        </p>
+                    </div>
+                </a>
+            </article>
+
+            <!-- Карточка статьи о Кругобайкальской железной дороге -->
+            <article class="article-card">
+                <a href="railway.html" class="article-link">
+                    <div class="article-image">
+                        <img src="../media/image2/2.jpg" alt="Кругобайкальская железная дорога">
+                    </div>
+                    <div class="article-content">
+                        <h3>Кругобайкальская железная дорога</h3>
+                        <p class="article-description">
+                            Исследуйте историю одной из самых живописных железных дорог России. Уникальное инженерное 
+                            сооружение, построенное в начале XX века и ставшее частью Транссибирской магистрали.
+                        </p>
+                    </div>
+                </a>
+            </article>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 0 20px;">
+        <p>© 2025 Наследие Байкала. Все права защищены.</p>
+        <p style="font-size: 14px; margin-top: 10px; color: white;">Сайт создан в образовательных/исследовательских целях</p>
+    </div>
+</footer>
+
+</body>
+</html>

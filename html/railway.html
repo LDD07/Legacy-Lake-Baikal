@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кругобайкальская железная дорога - Байкальская история</title>
+    <link rel="icon" type="image/jpeg" href="../media/logo/2.jpg">
+    <link rel="stylesheet" href="../css/main.css">
+    <script>
+        // Применяем тему сразу, до загрузки DOM
+        (function() {
+            const savedTheme = localStorage.getItem('theme') || 'theme-light';
+            document.documentElement.className = savedTheme;
+        })();
+    </script>
+    <script defer src="../js/main.js"></script>
+</head>
+
+<body>
+
+<header class="top-menu">
+    <div class="logo">⚓ Байкальская история</div>
+    <nav class="top-nav">
+        <a href="index.html">Главная</a>
+        <!-- Переключатель темы для мобильных -->
+        <div class="theme-switcher-mobile">
+            <span>Тема</span>
+            <label class="switch">
+                <input type="checkbox" class="theme-slider" id="theme-slider-mobile">
+                <span class="slider round"></span>
+            </label>
+        </div>
+    </nav>
+</header>
+
+<!-- Прогресс-бар чтения -->
+<div class="reading-progress-bar"></div>
+
+<nav class="sidebar-nav">
+    <ul>
+        <li><a href="#history">История строительства</a></li>
+        <li><a href="#construction">Особенности строительства</a></li>
+        <li><a href="#route">Маршрут и станции</a></li>
+        <li><a href="#map">Интерактивная карта</a></li>
+        <li><a href="#gallery">Фотогалерея</a></li>
+        <li><a href="#modern">Современное состояние</a></li>
+    </ul>
+</nav>
+
+<!-- Переключатель темы для десктопа -->
+<div class="theme-switcher-desktop">
+    <span>Тема</span>
+    <label class="switch">
+        <input type="checkbox" class="theme-slider" id="theme-slider-desktop">
+        <span class="slider round"></span>
+    </label>
+</div>
+
+<!-- Кнопка "Наверх" -->
+<button class="scroll-to-top" id="scrollToTop" aria-label="Наверх">↑</button>
+
+<main class="main-content">
+    <section class="title-section parallax" style="background-image:url('../media/image2/3.jpg');">
+        <div class="title-content fade-in">
+            <h1>Кругобайкальская железная дорога</h1>
+            <p>История. Инженерия. Наследие.</p>
+        </div>
+    </section>
+
+    <section class="gallery fade-in">
+        <img src="../media/image2/1.jfif" alt="Кругобайкальская железная дорога - вид 1">
+        <img src="../media/image2/2.jpg" alt="Кругобайкальская железная дорога - вид 2">
+        <img src="../media/image2/4.jpg" alt="Кругобайкальская железная дорога - вид 3">
+    </section>
+    
+    <section id="history" class="text-block fade-in">
+        <h2>История строительства</h2>
+        <p>
+            Кругобайкальская железная дорога (КБЖД) — участок Транссибирской магистрали, построенный в начале XX века 
+            для обхода озера Байкал с юга. До её строительства переправа через Байкал осуществлялась с помощью 
+            ледоколов «Байкал» и «Ангара».
+        </p>
+        <p>
+            Строительство дороги началось в 1902 году и было завершено в 1905 году. Это был один из самых сложных 
+            участков Транссибирской магистрали из-за сложного рельефа местности и необходимости строительства множества 
+            тоннелей, мостов и виадуков.
+        </p>
+        <p>
+            После ввода в эксплуатацию КБЖД ледокольная переправа через Байкал стала использоваться реже, хотя полностью 
+            не прекратила свою работу. Дорога позволила обеспечить круглогодичное железнодорожное сообщение по Транссибу.
+        </p>
+    </section>
+
+    <section class="gallery fade-in">
+        <img src="../media/image2/6.jpg" alt="Строительство КБЖД 1">
+        <img src="../media/image2/7.jpg" alt="Строительство КБЖД 2">
+    </section>
+
+    <section id="construction" class="text-block fade-in">
+        <h2>Особенности строительства</h2>
+        <p>
+            Кругобайкальская железная дорога протяженностью около 89 километров была построена в исключительно сложных 
+            условиях. Участок проходит вдоль берега Байкала, где скальные обрывы чередуются с глубокими ущельями.
+        </p>
+        <p>
+            На этом участке было построено 39 тоннелей общей протяженностью более 7 километров, 16 каменных галерей, 
+            более 470 мостов и виадуков, а также множество подпорных стенок. Строительство велось вручную, с использованием 
+            взрывчатых веществ для прокладки тоннелей в скальных породах.
+        </p>
+        <p>
+            Инженерные решения, примененные при строительстве КБЖД, были передовыми для своего времени. Многие мосты 
+            и тоннели сохранились до наших дней и продолжают использоваться.
+        </p>
+    </section>
+
+    <section class="parallax" style="background-image:url('../media/image2/31.jpg'); height:350px;"></section>
+
+    <section id="route" class="text-block fade-in">
+        <h2>Маршрут и станции</h2>
+        <p>
+            Кругобайкальская железная дорога начинается от станции Слюдянка и заканчивается на станции Порт Байкал. 
+            Дорога проходит вдоль южного берега озера Байкал, огибая его с юга.
+        </p>
+        <p>
+            На маршруте расположены многочисленные станции и остановочные пункты, многие из которых имеют историческое 
+            значение. Среди них — станции Култук, Маритуй, Шарыжалгай, Байкал и другие.
+        </p>
+        <p>
+            Каждая станция имеет свою историю и особенности. Некоторые из них были построены как временные, но 
+            продолжают функционировать и сегодня, являясь частью культурного наследия региона.
+        </p>
+    </section>
+
+
+
+    
+
+    <section id="map" class="map-block fade-in">
+        <h2>Интерактивная карта станций</h2>
+        <div class="map-container">
+            <div class="map_wrapper">
+                <img src="../media/map/mar.png" alt="Маршруты">
+                <svg viewBox="0 0 1920 1079">
+                    <path data-text="Танхо́й — станция Восточно-Сибирской железной дороги на Транссибирской магистрали." data-photo="../media/map/1.jpg" data-title="О станции" stroke="#000000" stroke-width="5" class="box" d="m 759.98542,665.63482 v -74.56994 h 186.34635 v 74.25597"/>
+                    <path data-text="Переёмная — железнодорожная станция Восточно-Сибирской железной дороги на Транссибирской магистрали." data-photo="../media/map/2.jpg" data-title="О станции" stroke="#000000" stroke-width="5" class="box" d="m 1056.8523,554.48637 v -65.77854 h 249.4926 v 65.66727"/>
+                    <path data-text="Ми́шиха — железнодорожная станция Восточно-Сибирской железной дороги на Транссибирской магистрали." data-photo="../media/map/3.jpg" data-title="О станции" stroke="#000000" stroke-width="5" class="box" d="m 1573.1902,433.60457 -0.157,-71.27316 -199.6904,-3.92473 0.9419,70.48821"/>
+                    <path data-text="Мысова́я — станция Восточно-Сибирской железной дороги на Транссибирской магистрали (5477 километр). Расположена в Кабанском районе Бурятии на территории города Бабушкин." data-photo="../media/map/4.jpg" data-title="О станции" stroke="#000000" stroke-width="5" class="box" d="M 1633.0032,292.00018 V 221.041 h 216.3313 v 73.47101"/>
+                </svg>
+            </div>
+        </div>
+
+        <!-- Всплывающее окно -->
+        <div class="info__bg">
+            <div class="info__block">
+                <img class="info__photo" src="" alt="">
+                <h2 class="info_title"></h2>
+                <p class="info_text"></p>
+            </div>
+        </div>
+    </section>
+    <section class="parallax" style="background-image:url('../media/image2/30.jpg'); height:350px;"></section>
+        <section id="gallery" class="gallery fade-in">
+        <h2 style="grid-column: 1 / -1; text-align: center; margin-bottom: 30px;">Фотогалерея</h2>
+        <img src="../media/image2/8.jpg" alt="КБЖД - тоннель 1">
+        <img src="../media/image2/9.jpg" alt="КБЖД - вид на Байкал 1">
+        <img src="../media/image2/10.jpg" alt="КБЖД - вид на поезд 1">
+        <img src="../media/image2/11.jpg" alt="КБЖД - миниатюра">
+        <img src="../media/image2/12.jpg" alt="КБЖД - карта-схема">
+        <img src="../media/image2/13.jpg" alt="КБЖД - тоннель 2">
+    </section>
+
+
+
+    <section id="modern" class="text-block fade-in">
+        <h2>Современное состояние</h2>
+        <p>
+            В настоящее время Кругобайкальская железная дорога является частью Иркутского региона Восточно-Сибирской 
+            железной дороги. Участок от Слюдянки до Порта Байкал используется для пассажирского и грузового движения.
+        </p>
+        <p>
+            Многие объекты КБЖД признаны памятниками истории и культуры. Дорога привлекает туристов со всего мира, 
+            которые приезжают полюбоваться живописными видами Байкала и уникальными инженерными сооружениями.
+        </p>
+        <p>
+            В последние годы ведется активная работа по сохранению и реставрации исторических объектов дороги. 
+            КБЖД является не только транспортной артерией, но и важным туристическим маршрутом, рассказывающим об 
+            истории освоения Сибири и строительства Транссибирской магистрали.
+        </p>
+    </section>
+
+    <!-- Навигация между статьями -->
+    <section class="article-navigation fade-in">
+        <div class="nav-buttons">
+            <a href="angara.html" class="nav-btn nav-btn-prev">← Предыдущая статья: Ледокол «Ангара»</a>
+            <a href="index.html" class="nav-btn nav-btn-home">На главную</a>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 0 20px;">
+        <p>© 2025 Байкальская история. Все права защищены.</p>
+        <p style="font-size: 14px; margin-top: 10px; color: white;">Сайт создан в образовательных/исследовательских целях</p>
+    </div>
+</footer>
+
+<!-- Модальное окно для полноэкранного просмотра картинок -->
+<div id="imageModal" class="modal">
+    <button class="modal-arrow prev" aria-label="Предыдущее фото">‹</button>
+    <span class="close">&times;</span>
+    <img class="modal-content" id="modalImage">
+    <div class="modal-caption" id="modalCaption"></div>
+    <button class="modal-arrow next" aria-label="Следующее фото">›</button>
+</div>
+
+</body>
+</html>
+
